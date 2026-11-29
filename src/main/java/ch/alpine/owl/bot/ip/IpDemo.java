@@ -14,7 +14,7 @@ import ch.alpine.bridge.gfx.GeometricComponent;
 import ch.alpine.bridge.gfx.GeometricLayer;
 import ch.alpine.bridge.gfx.PvmBuilder;
 import ch.alpine.bridge.gfx.RenderInterface;
-import ch.alpine.bridge.ref.ann.FieldFuse;
+import ch.alpine.bridge.ref.Fuse;
 import ch.alpine.bridge.ref.ann.ReflectionMarker;
 import ch.alpine.owl.util.ren.RenderElements;
 import ch.alpine.owlets.glc.core.TrajectoryPlanner;
@@ -25,8 +25,7 @@ import ch.alpine.tensor.qty.Quantity;
 class IpDemo extends AbstractDemo implements RenderInterface, Runnable {
   @ReflectionMarker
   static class Param {
-    @FieldFuse
-    public transient Boolean compute = false;
+    public transient Fuse compute = Fuse.init();
   }
 
   private final IpProvider ipProvider = new IpProvider() {
