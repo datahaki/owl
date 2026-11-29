@@ -22,7 +22,7 @@ public class SignedDistRender implements RenderInterface {
   private final Showable showable;
 
   public SignedDistRender(CoordinateBoundingBox cbb, int res, SignedDistanceFunction<Tensor> sdf) {
-    Tensor matrix = Meshgrid.of(cbb, res).image(sdf::signedDistance);
+    Tensor matrix = Meshgrid.of(cbb, res).image(true, sdf::signedDistance);
     this.cbb = cbb;
     showable = DensityPlot.of(matrix, cbb, ColorDataGradients.PARULA.deriveWithOpacity(RealScalar.of(0.4)));
   }
