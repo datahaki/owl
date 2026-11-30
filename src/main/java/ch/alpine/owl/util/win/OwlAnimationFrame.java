@@ -48,7 +48,6 @@ public class OwlAnimationFrame {
         try {
           Files.createDirectories(directory);
         } catch (IOException e) {
-          // TODO Auto-generated catch block
           e.printStackTrace();
         }
         timerTask = new TimerTask() {
