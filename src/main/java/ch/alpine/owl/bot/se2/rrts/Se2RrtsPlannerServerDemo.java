@@ -87,7 +87,8 @@ enum Se2RrtsPlannerServerDemo {
       new Expand<>(server).steps(200);
       Optional<List<TrajectorySample>> optional = server.getTrajectory();
       if (optional.isPresent()) {
-        optional.get().stream().map(TrajectorySample::stateTime).map(StateTime::state).forEach(trajectory::append);
+        optional.get().stream() //
+            .map(TrajectorySample::stateTime).map(StateTime::state).forEach(trajectory::append);
         // owlFrame.geometricComponent.addRenderInterface(new RenderInterface() {
         // @Override
         // public void render(GeometricLayer geometricLayer, Graphics2D graphics) {

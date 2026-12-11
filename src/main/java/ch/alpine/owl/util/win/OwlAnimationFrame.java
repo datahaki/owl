@@ -99,7 +99,8 @@ public class OwlAnimationFrame {
     }
     {
       jToggleButtonRecord.addActionListener(actionListener);
-      timerFrame.jToolBar().add(jToggleButtonRecord);
+      // somewhere else but not the old toolbar
+      // timerFrame.jToolBar().add(jToggleButtonRecord);
     }
   }
 
