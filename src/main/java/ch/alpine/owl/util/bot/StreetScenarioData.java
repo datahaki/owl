@@ -30,7 +30,7 @@ public class StreetScenarioData {
   // public final Tensor imageLanes;
 
   private StreetScenarioData(String id) {
-    final String prefix = "/simulation/" + id + "/";
+    final String prefix = "simulation/" + id + "/";
     render = ResourceData.bufferedImage(prefix + "render.png");
     imagePedLegal = ImageBlackWhiteQ.require(Import.of(prefix + "ped_obs_legal.png"));
     imagePedIllegal = ImageBlackWhiteQ.require(Import.of(prefix + "ped_obs_illegal.png"));

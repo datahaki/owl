@@ -28,7 +28,7 @@ class ImageRegionsTest {
 
   @Test
   void testDubendorf() {
-    BufferedImage bufferedImage = ResourceData.bufferedImage("/dubilab/localization/20180122.png");
+    BufferedImage bufferedImage = ResourceData.bufferedImage("dubilab/localization/20180122.png");
     assertEquals(bufferedImage.getWidth(), 640);
     assertEquals(bufferedImage.getHeight(), 640);
   }

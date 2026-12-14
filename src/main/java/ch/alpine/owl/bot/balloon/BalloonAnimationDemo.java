@@ -39,7 +39,7 @@ class BalloonAnimationDemo extends OwlAnimationDemo {
     CoordinateBoundingBox coordinateBoundingBox = CoordinateBoundingBox.of( //
         Clips.positive(range.Get(0)), Clips.positive(range.Get(1)));
     MemberQ imageRegion = new BufferedImageRegion( //
-        ResourceData.bufferedImage("/io/mountainChain.png"), coordinateBoundingBox, true);
+        ResourceData.bufferedImage("io/mountainChain.png"), coordinateBoundingBox, true);
     geometricComponent.addRenderInterfaceBackground(RegionRenderFactory.create(imageRegion));
     add(balloonEntity);
     geometricComponent.addRenderInterfaceBackground(AxesRender.INSTANCE);

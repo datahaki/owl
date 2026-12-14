@@ -29,7 +29,7 @@ import ch.alpine.tensor.qty.Quantity;
 public class R2NdTreeAnimationDemo implements DemoInterface {
   @Override
   public TimerFrame getWindow() {
-    String path = "/io/track0_100.png";
+    String path = "io/track0_100.png";
     BufferedImage bufferedImage = ResourceData.bufferedImage(path);
     MemberQ imageRegion = ImageRegions.from(bufferedImage, Tensors.vector(10, 10), false);
     MemberQ region = RnPointcloudRegions.from(imageRegion, RealScalar.of(0.3));

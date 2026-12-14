@@ -56,7 +56,7 @@ class BalloonEntity extends AbstractCircularEntity {
     super(episodeIntegrator, trajectoryControl);
     add(BalloonFallbackControl.INSTANCE);
     this.stateSpaceModel = stateSpaceModel;
-    bufferedImage = ResourceData.bufferedImage("/graphics/hotairballoon.png");
+    bufferedImage = ResourceData.bufferedImage("graphics/hotairballoon.png");
   }
 
   @Override // from TensorMetric
