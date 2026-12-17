@@ -27,14 +27,10 @@ public enum RenderElements {
   ;
   public static void setRrts(GeometricComponent geometricComponent, TransitionSpace transitionSpace, RrtsNode root,
       TransitionRegionQuery transitionRegionQuery) {
-    try {
-      Collection<RrtsNode> nodes = Nodes.ofSubtree(root);
-      Collection<RrtsNode> collection = Serialization.copy(nodes);
-      RenderElements.create(collection, Serialization.copy(transitionRegionQuery)).forEach(geometricComponent::addRenderInterface);
-      geometricComponent.addRenderInterface(new TransitionRender(transitionSpace).setCollection(collection));
-    } catch (Exception exception) {
-      exception.printStackTrace();
-    }
+    Collection<RrtsNode> nodes = Nodes.ofSubtree(root);
+    Collection<RrtsNode> collection = Serialization.copy(nodes);
+    RenderElements.create(collection, Serialization.copy(transitionRegionQuery)).forEach(geometricComponent::addRenderInterface);
+    geometricComponent.addRenderInterface(new TransitionRender(transitionSpace).setCollection(collection));
   }
 
   public static Collection<RenderInterface> create(TrajectoryPlanner trajectoryPlanner) {
