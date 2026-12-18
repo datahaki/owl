@@ -1,10 +1,10 @@
 // code by gjoel
 package ch.alpine.owl.lane;
 
+import ch.alpine.extern.ArgMin;
 import ch.alpine.sophis.crv.d2.Extract2D;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.alg.Rotate;
-import ch.alpine.tensor.ext.ArgMin;
 import ch.alpine.tensor.nrm.Vector2Norm;
 
 public class LaneSegment implements LaneInterface {

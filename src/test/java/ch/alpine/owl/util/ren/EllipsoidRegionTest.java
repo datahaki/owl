@@ -11,6 +11,7 @@ import java.util.List;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.owlets.math.state.SimpleTrajectoryRegionQuery;
 import ch.alpine.owlets.math.state.StateTime;
 import ch.alpine.owlets.math.state.TimeDependentRegion;
@@ -21,7 +22,6 @@ import ch.alpine.sophis.reg.ImplicitFunctionRegion;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Tensors;
 import ch.alpine.tensor.chq.MemberQ;
-import ch.alpine.tensor.ext.Serialization;
 
 class EllipsoidRegionTest {
   @Test

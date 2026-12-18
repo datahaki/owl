@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.owlets.rrts.adapter.SampledTransitionRegionQuery;
 import ch.alpine.owlets.rrts.adapter.TransitionRegionQueryUnion;
 import ch.alpine.owlets.rrts.core.TransitionRegionQuery;
@@ -14,7 +15,6 @@ import ch.alpine.sophis.ts.RnTransitionSpace;
 import ch.alpine.sophis.ts.Transition;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Tensors;
-import ch.alpine.tensor.ext.Serialization;
 
 class TransitionRegionQueryUnionTest {
   @Test

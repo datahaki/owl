@@ -5,9 +5,9 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.sophis.reg.ImplicitFunctionRegion;
 import ch.alpine.tensor.Tensors;
-import ch.alpine.tensor.ext.Serialization;
 
 class R2BubblesTest {
   @Test

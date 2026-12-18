@@ -3,12 +3,12 @@ package ch.alpine.owl.bot.ap;
 
 import java.util.Objects;
 
+import ch.alpine.extern.PackageTestAccess;
 import ch.alpine.sophis.reg.LinearRegion;
 import ch.alpine.sophis.reg.So2Region;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.chq.MemberQ;
-import ch.alpine.tensor.ext.PackageTestAccess;
 
 class ApComboRegion implements MemberQ {
   /** @param goal = {zCenter, velocityCenter, gammaCenter} defining center of goal region

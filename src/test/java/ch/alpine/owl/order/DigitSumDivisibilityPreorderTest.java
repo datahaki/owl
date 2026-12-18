@@ -11,6 +11,7 @@ import java.util.function.Supplier;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.owlets.math.order.MinTracker;
 import ch.alpine.owlets.math.order.OrderComparator;
 import ch.alpine.owlets.math.order.OrderComparison;
@@ -19,7 +20,6 @@ import ch.alpine.owlets.math.order.TransitiveMinTracker;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Tensor;
-import ch.alpine.tensor.ext.Serialization;
 import ch.alpine.tensor.pdf.Distribution;
 import ch.alpine.tensor.pdf.RandomVariate;
 import ch.alpine.tensor.pdf.TensorShuffle;

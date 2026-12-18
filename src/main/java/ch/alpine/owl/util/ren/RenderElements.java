@@ -8,6 +8,7 @@ import java.util.Optional;
 
 import ch.alpine.bridge.gfx.GeometricComponent;
 import ch.alpine.bridge.gfx.RenderInterface;
+import ch.alpine.extern.Serialization;
 import ch.alpine.owlets.data.tree.Nodes;
 import ch.alpine.owlets.data.tree.StateCostNode;
 import ch.alpine.owlets.glc.adapter.EtaRaster;
@@ -21,7 +22,6 @@ import ch.alpine.owlets.math.state.TrajectorySample;
 import ch.alpine.owlets.rrts.core.RrtsNode;
 import ch.alpine.owlets.rrts.core.TransitionRegionQuery;
 import ch.alpine.sophis.ts.TransitionSpace;
-import ch.alpine.tensor.ext.Serialization;
 
 public enum RenderElements {
   ;

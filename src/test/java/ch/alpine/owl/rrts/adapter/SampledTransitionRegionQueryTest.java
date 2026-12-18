@@ -3,11 +3,11 @@ package ch.alpine.owl.rrts.adapter;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.owlets.rrts.adapter.SampledTransitionRegionQuery;
 import ch.alpine.owlets.rrts.core.TransitionRegionQuery;
 import ch.alpine.sophis.reg.Regions;
 import ch.alpine.tensor.RealScalar;
-import ch.alpine.tensor.ext.Serialization;
 
 class SampledTransitionRegionQueryTest {
   @Test

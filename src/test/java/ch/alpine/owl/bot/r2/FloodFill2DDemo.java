@@ -5,6 +5,7 @@ import java.io.IOException;
 import java.util.List;
 
 import ch.alpine.ascony.img.FloodFill2D;
+import ch.alpine.extern.HomeDirectory;
 import ch.alpine.sophis.math.ImageGradient;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Scalar;
@@ -12,7 +13,6 @@ import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.alg.Array;
 import ch.alpine.tensor.alg.Dimensions;
 import ch.alpine.tensor.api.ScalarUnaryOperator;
-import ch.alpine.tensor.ext.HomeDirectory;
 import ch.alpine.tensor.io.Export;
 import ch.alpine.tensor.qty.Timing;
 import ch.alpine.tensor.sca.Clip;

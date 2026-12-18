@@ -10,6 +10,7 @@ import java.util.Collection;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.owlets.math.order.MinTracker;
 import ch.alpine.owlets.math.order.NegTransitiveMinTracker;
 import ch.alpine.owlets.math.order.OrderComparator;
@@ -18,7 +19,6 @@ import ch.alpine.owlets.math.order.RepresentativeNegTransitiveMinTracker;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.Tensors;
-import ch.alpine.tensor.ext.Serialization;
 import ch.alpine.tensor.nrm.MatrixInfinityNorm;
 import ch.alpine.tensor.nrm.VectorInfinityNorm;
 import ch.alpine.tensor.pdf.Distribution;

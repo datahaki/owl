@@ -4,11 +4,11 @@ package ch.alpine.owl.bot.r2;
 import java.awt.image.BufferedImage;
 
 import ch.alpine.ascony.reg.BufferedImageRegion;
+import ch.alpine.extern.ResourceData;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.Throw;
 import ch.alpine.tensor.alg.TensorRank;
 import ch.alpine.tensor.chq.MemberQ;
-import ch.alpine.tensor.ext.ResourceData;
 import ch.alpine.tensor.opt.nd.CoordinateBoundingBox;
 import ch.alpine.tensor.sca.Clips;
 

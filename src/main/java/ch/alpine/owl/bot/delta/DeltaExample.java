@@ -5,6 +5,7 @@ import java.util.Collection;
 
 import ch.alpine.ascony.reg.BufferedImageRegion;
 import ch.alpine.bridge.gfx.RenderInterface;
+import ch.alpine.extern.ResourceData;
 import ch.alpine.owl.bot.r2.ImageGradientInterpolation;
 import ch.alpine.owlets.glc.adapter.CatchyTrajectoryRegionQuery;
 import ch.alpine.owlets.glc.adapter.EtaRaster;
@@ -25,7 +26,6 @@ import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.Tensors;
 import ch.alpine.tensor.chq.MemberQ;
-import ch.alpine.tensor.ext.ResourceData;
 import ch.alpine.tensor.io.Import;
 import ch.alpine.tensor.opt.nd.CoordinateBoundingBox;
 import ch.alpine.tensor.qty.Quantity;

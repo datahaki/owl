@@ -11,6 +11,7 @@ import java.util.Objects;
 
 import ch.alpine.ascony.ren.ImageRender;
 import ch.alpine.bridge.gfx.GeometricLayer;
+import ch.alpine.extern.ResourceData;
 import ch.alpine.owl.ani.api.AbstractCircularEntity;
 import ch.alpine.owl.ani.api.TrajectoryControl;
 import ch.alpine.owl.util.ren.TrajectoryRender;
@@ -31,7 +32,6 @@ import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.Tensors;
-import ch.alpine.tensor.ext.ResourceData;
 import ch.alpine.tensor.nrm.Vector2NormSquared;
 import ch.alpine.tensor.opt.nd.CoordinateBoundingBox;
 import ch.alpine.tensor.qty.Quantity;

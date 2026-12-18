@@ -3,6 +3,7 @@ package ch.alpine.owl.bot.se2.rl;
 
 import java.util.Collection;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.owl.bot.se2.glc.Se2CarFlows;
 import ch.alpine.owl.util.bot.FlowsInterface;
 import ch.alpine.subare.mod.DiscreteModel;
@@ -16,7 +17,6 @@ import ch.alpine.tensor.Tensors;
 import ch.alpine.tensor.alg.Array;
 import ch.alpine.tensor.alg.Range;
 import ch.alpine.tensor.api.ScalarUnaryOperator;
-import ch.alpine.tensor.ext.Integers;
 import ch.alpine.tensor.lie.Permutations;
 import ch.alpine.tensor.num.Rationalize;
 import ch.alpine.tensor.sca.gam.Factorial;

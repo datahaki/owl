@@ -4,6 +4,7 @@ package ch.alpine.owl.bot.rn.glc;
 import java.awt.image.BufferedImage;
 
 import ch.alpine.ascony.win.TimerFrame;
+import ch.alpine.extern.ResourceData;
 import ch.alpine.owl.ani.api.MouseGoal;
 import ch.alpine.owl.ani.api.TrajectoryControl;
 import ch.alpine.owl.bot.r2.ImageRegions;
@@ -21,7 +22,6 @@ import ch.alpine.sophis.flow.TimeIntegrators;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Tensors;
 import ch.alpine.tensor.chq.MemberQ;
-import ch.alpine.tensor.ext.ResourceData;
 import ch.alpine.tensor.qty.Quantity;
 
 /** demo shows the use of a cost image that is added to the distance cost

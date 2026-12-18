@@ -7,12 +7,12 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
+import ch.alpine.extern.ArgMin;
 import ch.alpine.owlets.glc.adapter.Trajectories;
 import ch.alpine.owlets.math.state.StateTime;
 import ch.alpine.owlets.math.state.TrajectorySample;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Tensor;
-import ch.alpine.tensor.ext.ArgMin;
 
 /** trajectory control for a time-invariant state-space */
 public abstract class StateTrajectoryControl implements TrajectoryControl, Serializable {

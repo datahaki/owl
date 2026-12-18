@@ -21,11 +21,11 @@ import ch.alpine.ascony.win.TimerFrame;
 import ch.alpine.bridge.awt.OffscreenRender;
 import ch.alpine.bridge.gfx.GeometricLayer;
 import ch.alpine.bridge.gfx.RenderInterface;
+import ch.alpine.extern.HomeDirectory;
 import ch.alpine.owl.ani.api.AnimationInterface;
 import ch.alpine.owl.ani.api.TrajectoryEntity;
 import ch.alpine.owlets.math.state.StateTime;
 import ch.alpine.tensor.Scalar;
-import ch.alpine.tensor.ext.HomeDirectory;
 import ch.alpine.tensor.qty.Timing;
 
 public class OwlAnimationFrame {
