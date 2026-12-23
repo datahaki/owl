@@ -27,7 +27,7 @@ public class LidarRaytracer implements Serializable {
    * @param ranges vector with non-negative entries */
   public LidarRaytracer(Tensor angles, Tensor ranges) {
     directions = angles.maps(AngleVector::of);
-    max_range = ranges.stream().map(Scalar.class::cast).reduce(Max::of).orElseThrow();
+    max_range = (Scalar) Max.of(ranges);
     localRays = directions.stream().map(dir -> TensorProduct.of(ranges, dir)).collect(Collectors.toList());
   }
 
