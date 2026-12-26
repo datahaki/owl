@@ -120,7 +120,7 @@ public class CarPolicyEntity extends PolicyEntity implements RewardInterface {
       // <- compute reward based on prev_state,
       prev_reward = reward(prev_state, prev_action, state);
       // GlobalAssert.that(Objects.nonNull(prev_reward));
-      episodeLog.add(new StepRecord(prev_state, prev_action, prev_reward, state));
+      episodeLog.add(new StepRecord(prev_state, prev_action, prev_reward, state, null));
     }
     prev_state = state;
     PolicyWrap policyWrap = new PolicyWrap(policy);
