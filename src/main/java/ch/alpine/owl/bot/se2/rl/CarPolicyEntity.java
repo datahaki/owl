@@ -21,7 +21,6 @@ import ch.alpine.owlets.math.state.SimpleEpisodeIntegrator;
 import ch.alpine.owlets.math.state.StateTime;
 import ch.alpine.owlets.math.state.TrajectoryRegionQuery;
 import ch.alpine.subare.api.StepRecord;
-import ch.alpine.subare.mod.RewardInterface;
 import ch.alpine.subare.pol.PolicyBase;
 import ch.alpine.subare.pol.PolicyType;
 import ch.alpine.subare.pol.PolicyWrap;
@@ -43,7 +42,7 @@ import ch.alpine.tensor.img.Raster;
 import ch.alpine.tensor.io.ImageFormat;
 import ch.alpine.tensor.lie.rot.CirclePoints;
 
-public class CarPolicyEntity extends PolicyEntity implements RewardInterface {
+public class CarPolicyEntity extends PolicyEntity {
   private static final Color[] COLORS = new Color[] { //
       new Color(255, 192, 192), //
       new Color(192, 255, 192), //
@@ -116,11 +115,11 @@ public class CarPolicyEntity extends PolicyEntity implements RewardInterface {
     StateTime stateTime = getStateTimeNow();
     Tensor pair = represent(stateTime); // may be augmented state time, and/or observation etc.
     Tensor state = pair.get(0);
-    if (Objects.nonNull(prev_state) && !carDiscreteModel.isTerminal(prev_state)) {
+    if (Objects.nonNull(prev_state) && !CarDiscreteModel.isTerminal(prev_state)) {
       // <- compute reward based on prev_state,
-      prev_reward = reward(prev_state, prev_action, state);
+      prev_reward = _reward(prev_state, prev_action, state);
       // GlobalAssert.that(Objects.nonNull(prev_reward));
-      episodeLog.add(new StepRecord(prev_state, prev_action, prev_reward, state, null));
+      episodeLog.add(new StepRecord(prev_state, prev_action, prev_reward, state, false));
     }
     prev_state = state;
     PolicyWrap policyWrap = new PolicyWrap(policy);
@@ -141,9 +140,8 @@ public class CarPolicyEntity extends PolicyEntity implements RewardInterface {
     return ScanToState.of(range);
   }
 
-  @Override // from RewardInterface
-  public Scalar reward(Tensor state, Tensor action, Tensor next) {
-    return !carDiscreteModel.isTerminal(state) && carDiscreteModel.isTerminal(next) //
+  public Scalar _reward(Tensor state, Tensor action, Tensor next) {
+    return !CarDiscreteModel.isTerminal(state) && CarDiscreteModel.isTerminal(next) //
         ? RealScalar.of(-1)
         : RealScalar.ZERO;
   }
