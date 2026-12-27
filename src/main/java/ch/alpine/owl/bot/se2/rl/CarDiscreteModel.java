@@ -6,7 +6,7 @@ import java.util.Collection;
 import ch.alpine.extern.Integers;
 import ch.alpine.owl.bot.se2.glc.Se2CarFlows;
 import ch.alpine.owl.util.bot.FlowsInterface;
-import ch.alpine.subare.api.FullDiscreteModel;
+import ch.alpine.subare.api.SmallModel;
 import ch.alpine.subare.api.StepRecord;
 import ch.alpine.tensor.Rational;
 import ch.alpine.tensor.RealScalar;
@@ -21,7 +21,7 @@ import ch.alpine.tensor.lie.Permutations;
 import ch.alpine.tensor.num.Rationalize;
 import ch.alpine.tensor.sca.gam.Factorial;
 
-class CarDiscreteModel implements FullDiscreteModel {
+class CarDiscreteModel implements SmallModel {
   // TODO ALG should depend on time!
   private static final Scalar DISCOUNT_FACTOR = RealScalar.of(0.98);
   // ---
@@ -74,6 +74,11 @@ class CarDiscreteModel implements FullDiscreteModel {
 
   @Override
   public StepRecord sample(Tensor state, Tensor action) {
+    throw new UnsupportedOperationException();
+  }
+
+  @Override
+  public Tensor startStates() {
     throw new UnsupportedOperationException();
   }
 }
