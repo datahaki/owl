@@ -16,7 +16,7 @@ class CarDiscreteModelTest {
   void testStateCount() {
     for (int n = 2; n < 7; ++n) {
       CarDiscreteModel cdm = new CarDiscreteModel(n, 2);
-      Tensor states = cdm.states();
+      Tensor states = cdm.allStates();
       assertEquals(states.length(), Scalars.intValueExact(Factorial.of(n).multiply(Rational.HALF)) + 1);
     }
   }
