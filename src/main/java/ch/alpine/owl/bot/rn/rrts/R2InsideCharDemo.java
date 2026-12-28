@@ -54,7 +54,7 @@ enum R2InsideCharDemo {
     TimerFrame timerFrame = OwlGui.rrts(transitionSpace, root, transitionRegionQuery);
     timerFrame.setBounds(100, 100, 650, 550);
     timerFrame.geometricComponent().addRenderInterfaceBackground(RegionRenderFactory.create(region));
-    System.out.println(rrts.rewireCount());
+    IO.println(rrts.rewireCount());
     RrtsNodes.costConsistency(root, transitionSpace, LengthCostFunction.INSTANCE);
   }
 

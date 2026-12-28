@@ -32,18 +32,18 @@ enum ApDemo {
     // owlyFrame.addBackground(RenderElements.create(plannerConstraint));
     // owlyFrame.addBackground(new DomainRender(trajectoryPlanner.getDomainMap(), eta));
     // ---
-    System.out.println("Initial starting point: " + INITIAL);
-    System.out.println("Final desired point: " + ApTrajectoryPlanner.GOAL);
+    IO.println("Initial starting point: " + INITIAL);
+    IO.println("Final desired point: " + ApTrajectoryPlanner.GOAL);
     // ---
     standardTrajectoryPlanner.insertRoot(new StateTime(INITIAL, Quantity.of(0, "s")));
     GlcExpand glcExpand = new GlcExpand(standardTrajectoryPlanner);
     glcExpand.findAny(15000);
     Optional<GlcNode> optional = standardTrajectoryPlanner.getBest();
     // ---
-    System.out.println("ExpandCount=" + glcExpand.getExpandCount());
+    IO.println("ExpandCount=" + glcExpand.getExpandCount());
     // ---
     if (optional.isPresent()) {
-      System.out.println(1);
+      IO.println(1);
       List<StateTime> trajectory = GlcNodes.getPathFromRootTo(optional.orElseThrow());
       StateTimeTrajectories.print(trajectory);
     }

@@ -101,7 +101,7 @@ enum ClothoidLaneSimulation {
         // show.getAxisX().setLabel("time [s]");
         // show.getAxisY().setLabel("cost");
         for (int rep = 0; rep < REPS; rep++) {
-          System.out.println("iteration " + (rep + 1));
+          IO.println("iteration " + (rep + 1));
           run(lane, show, ttfs, geometricLayer, task, rep + 1);
         }
         ScalarSummaryStatistics statistics = new ScalarSummaryStatistics();
@@ -110,7 +110,7 @@ enum ClothoidLaneSimulation {
             + "\n\ttime to first solution = %s +/- %s (min=%s, max=%s)" + "\n\tsuccess rate: %.2f%%", //
             task, statistics.getMean(), StandardDeviation.ofVector(ttfs), statistics.getMin(), statistics.getMax(), 100. * ttfs.length() / REPS);
         writer.println(summary.replace("\n", System.lineSeparator()));
-        System.out.println("\n" + summary + "\n");
+        IO.println("\n" + summary + "\n");
         // Showable jFreeChart = ListPlot.of(show);
         // TODO OWL can simplify!
         // Plot plot = jFreeChart.getPlot();

@@ -56,7 +56,7 @@ enum Se2ExpandDemo {
         animationWriter.write(bufferedImage);
       }
     }
-    System.out.println(rrts.rewireCount());
+    IO.println(rrts.rewireCount());
     RrtsNodes.costConsistency(root, transitionSpace, LengthCostFunction.INSTANCE);
   }
 

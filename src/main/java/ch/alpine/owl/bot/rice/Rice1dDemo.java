@@ -60,7 +60,7 @@ enum Rice1dDemo {
     GlcExpand glcExpand = new GlcExpand(trajectoryPlanner);
     glcExpand.findAny(1000);
     if (900 < glcExpand.getExpandCount())
-      System.out.println("close to upper bound: " + glcExpand.getExpandCount());
+      IO.println("close to upper bound: " + glcExpand.getExpandCount());
     return trajectoryPlanner;
   }
 

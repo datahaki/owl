@@ -75,7 +75,7 @@ class BalloonEntityTest {
     GlcExpand glcExpand = new GlcExpand(trajectoryPlanner);
     glcExpand.findAny(10_000);
     Optional<GlcNode> optional = trajectoryPlanner.getBest();
-    System.out.println("ExpandCount=" + glcExpand.getExpandCount());
+    IO.println("ExpandCount=" + glcExpand.getExpandCount());
     if (optional.isPresent()) {
       List<StateTime> trajectory = GlcNodes.getPathFromRootTo(optional.get());
       StateTimeTrajectories.print(trajectory);

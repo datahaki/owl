@@ -35,6 +35,6 @@ enum Se2rExpandDemo {
         Thread.sleep(10);
       }
     }
-    System.out.println("created gif");
+    IO.println("created gif");
   }
 }

@@ -47,7 +47,7 @@ class CarDiscreteModel implements DiscreteModel {
     actions = Tensor.of(collection.stream() //
         .map(u -> u.maps(suo)) //
     ).unmodifiable();
-    System.out.println(actions);
+    IO.println(actions);
     this.resolution = scans;
   }
 

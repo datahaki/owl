@@ -41,9 +41,9 @@ enum Se2IntegratorDemo {
       TimeIntegrators.RK45.step(stateSpaceModel, x, flow, h);
       s3.stop();
     }
-    System.out.println("car_int " + s1.seconds());
-    System.out.println("se2_int " + s4.seconds());
-    System.out.println("runge4_ " + s2.seconds());
-    System.out.println("runge45 " + s3.seconds());
+    IO.println("car_int " + s1.seconds());
+    IO.println("se2_int " + s4.seconds());
+    IO.println("runge4_ " + s2.seconds());
+    IO.println("runge45 " + s3.seconds());
   }
 }

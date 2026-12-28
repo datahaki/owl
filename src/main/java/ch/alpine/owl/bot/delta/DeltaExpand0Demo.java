@@ -41,7 +41,7 @@ class DeltaExpand0Demo extends AbstractDemo {
     RenderElements.create(deltaDemo.trajectoryPlanner).forEach(geometricComponent::addRenderInterface);
     Tensor digest = PvmBuilder.rhs().setOffset(50, 680).setPerPixel(100).digest();
     geometricComponent.setModel2Pixel(digest);
-    System.out.println("#expand = " + glcExpand.getExpandCount());
+    IO.println("#expand = " + glcExpand.getExpandCount());
   }
 
   static void main() {

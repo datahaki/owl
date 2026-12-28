@@ -42,7 +42,7 @@ class R2NoiseDemo implements ManipulateProvider {
         BallRandomSample.of(Tensors.vector(2, 0), RealScalar.of(3));
     for (int c = 0; c < numel; ++c)
       rrts.insertAsNode(RandomSample.of(randomSampleInterface), 15);
-    System.out.println("rewireCount=" + rrts.rewireCount());
+    IO.println("rewireCount=" + rrts.rewireCount());
     RrtsNodes.costConsistency(root, transitionSpace, LengthCostFunction.INSTANCE);
     RenderElements.setRrts(geometricComponent, transitionSpace, root, transitionRegionQuery);
     return geometricComponent;

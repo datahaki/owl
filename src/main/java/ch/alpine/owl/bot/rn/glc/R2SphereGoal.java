@@ -18,7 +18,7 @@ enum R2SphereGoal {
     TrajectoryPlanner trajectoryPlanner = r2SphereBase.create();
     GlcExpand glcExpand = new GlcExpand(trajectoryPlanner);
     glcExpand.findAny(1000);
-    System.out.println("ExpandCount=" + glcExpand.getExpandCount());
+    IO.println("ExpandCount=" + glcExpand.getExpandCount());
     Optional<GlcNode> optional = trajectoryPlanner.getBest();
     if (optional.isPresent()) {
       List<StateTime> trajectory = GlcNodes.getPathFromRootTo(optional.orElseThrow());

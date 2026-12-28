@@ -57,7 +57,7 @@ class IpProvider implements VoidProvider {
     GlcExpand glcExpand = new GlcExpand(trajectoryPlanner);
     // glcExpand.steps(50);
     glcExpand.findAny(3000);
-    System.out.println("ExpandCount=" + glcExpand.getExpandCount());
+    IO.println("ExpandCount=" + glcExpand.getExpandCount());
     Optional<GlcNode> optional = trajectoryPlanner.getBest();
     if (optional.isPresent()) {
       List<StateTime> trajectory = GlcNodes.getPathFromRootTo(optional.orElseThrow());

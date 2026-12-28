@@ -36,19 +36,19 @@ enum FloodFill2DDemo {
     final Tensor tensor = R2ImageRegions.inside_0f5c_2182_charImage();
     int ttl = 30;
     // ---
-    System.out.println("export image " + Dimensions.of(tensor));
+    IO.println("export image " + Dimensions.of(tensor));
     Export.of(HomeDirectory.Pictures.resolve("image.png"), tensor);
     Timing timing = Timing.started();
     Tensor cost_raw = FloodFill2D.of(tensor, ttl);
-    System.out.println("floodfill    " + timing.seconds());
-    System.out.println("export cost  " + Dimensions.of(cost_raw));
+    IO.println("floodfill    " + timing.seconds());
+    IO.println("export cost  " + Dimensions.of(cost_raw));
     Export.of(HomeDirectory.Pictures.resolve("image_cost_raw.png"), cost_raw);
     // ---
     Tensor cost = cost_raw;
     // MeanFilter.of(cost_raw, 2);
     // ---
     Tensor field_copy = ImageGradient.rotated(cost).multiply(RealScalar.of(1.0));
-    System.out.println("field: " + Dimensions.of(field_copy));
+    IO.println("field: " + Dimensions.of(field_copy));
     Tensor dx = field_copy.get(Tensor.ALL, Tensor.ALL, 0);
     Tensor dy = field_copy.get(Tensor.ALL, Tensor.ALL, 1);
     dx = dx.maps(GRAYSCALE);

@@ -25,7 +25,7 @@ public class R2TrajectoryControl extends StateTrajectoryControl {
       if (Scalars.lessThan(THRESHOLD, Vector2Norm.of(diff)))
         return Optional.of(Vector2Norm.NORMALIZE.apply(diff));
     }
-    // System.out.println("fail custom control");
+    // IO.println("fail custom control");
     return Optional.empty();
   }
 

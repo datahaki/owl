@@ -102,7 +102,7 @@ enum Se2RrtsPlannerServerDemo {
         stateTime = optional.get().getLast().stateTime();
         goal = RandomSample.of(randomSampleInterface);
       }
-      System.out.println(frame + "/" + 5);
+      IO.println(frame + "/" + 5);
       Thread.sleep(10);
     }
     TimerFrame timerFrame = OwlGui.rrts(transitionSpace, server.getRoot().get(), transitionRegionQuery);

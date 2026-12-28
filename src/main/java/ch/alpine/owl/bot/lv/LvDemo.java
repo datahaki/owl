@@ -54,7 +54,7 @@ class LvDemo implements ManipulateProvider {
     trajectoryPlanner.insertRoot(new StateTime(Tensors.vector(2, 0.5), Quantity.of(0, "s")));
     GlcExpand glcExpand = new GlcExpand(trajectoryPlanner);
     glcExpand.findAny(5000);
-    System.out.println("ExpandCount=" + glcExpand.getExpandCount());
+    IO.println("ExpandCount=" + glcExpand.getExpandCount());
     GeometricComponent geometricComponent = new GeometricComponent();
     RenderElements.create(trajectoryPlanner) //
         .forEach(geometricComponent::addRenderInterface);

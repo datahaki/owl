@@ -71,7 +71,7 @@ public class GokartEntity extends CarEntity {
 
   @Override // from PlannerCallback
   public void expandResult(List<TrajectorySample> head, TrajectoryPlanner trajectoryPlanner) {
-    // System.out.println(trajectoryPlanner.getDomainMap().values().size());
+    // IO.println(trajectoryPlanner.getDomainMap().values().size());
     edgeRender.setCollection(trajectoryPlanner.getDomainMap().values());
   }
 

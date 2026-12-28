@@ -25,7 +25,7 @@ public enum HeuristicAssert {
 
   public static void check(Optional<GlcNode> finalNode) {
     if (!finalNode.isPresent()) {
-      System.out.println("No Final GoalNode, therefore no ConsistencyCheck");
+      IO.println("No Final GoalNode, therefore no ConsistencyCheck");
       return;
     }
     check(finalNode.get());

@@ -74,7 +74,7 @@ enum Rice2dDemo {
     glcExpand.findAny(1000);
     // 550 1.6898229210000002 without parallel integration of trajectories
     // 555 1.149214356 with parallel integration of trajectories
-    System.out.println(glcExpand.getExpandCount() + " " + timing.seconds());
+    IO.println(glcExpand.getExpandCount() + " " + timing.seconds());
     Optional<GlcNode> optional = trajectoryPlanner.getBest();
     TimerFrame owlFrame = OwlGui.glc(trajectoryPlanner);
     if (optional.isPresent()) {
@@ -88,7 +88,7 @@ enum Rice2dDemo {
       owlFrame.geometricComponent().addRenderInterfaceBackground(trajectoryRender);
     }
     glcExpand.untilOptimal(1000);
-    System.out.println("ExpandCount=" + glcExpand.getExpandCount());
+    IO.println("ExpandCount=" + glcExpand.getExpandCount());
     optional = trajectoryPlanner.getBest();
     if (optional.isPresent()) {
       GlcNode glcNode = optional.orElseThrow();

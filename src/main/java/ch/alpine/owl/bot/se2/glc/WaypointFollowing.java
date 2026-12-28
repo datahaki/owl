@@ -60,7 +60,7 @@ public abstract class WaypointFollowing {
     };
     timer = new Timer("PlanningTimer");
     int period = 1000 / replanningRate.number().intValue();
-    // System.out.println("period="+period);
+    // IO.println("period="+period);
     timer.schedule(timerTask, 10, period);
   }
 

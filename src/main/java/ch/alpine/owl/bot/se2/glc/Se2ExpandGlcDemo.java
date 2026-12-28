@@ -45,7 +45,7 @@ enum Se2ExpandGlcDemo {
     Tensor eta = Tensors.of(RealScalar.of(6), RealScalar.of(6), SI.DEGREES.equipWithUnitNormalize(15).reciprocal());
     StateIntegrator stateIntegrator = new FixedStateIntegrator( //
         Se2CarIntegrator.INSTANCE, Se2StateSpaceModel.INSTANCE, Quantity.of(Rational.of(1, 10), "s"), 4);
-    System.out.println("scale=" + eta);
+    IO.println("scale=" + eta);
     FlowsInterface carFlows = Se2CarFlows.standard(Quantity.of(1, "s^-1"), SI.DEGREES.equipWithUnitNormalize(35));
     Collection<Tensor> controls = carFlows.getFlows(10);
     Se2ComboRegion se2ComboRegion = //

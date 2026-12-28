@@ -32,7 +32,7 @@ enum R2Demo {
     RandomSampleInterface randomSampleInterface = new BoxRandomSample(coordinateBoundingBox);
     for (int count = 0; count < 1000; ++count)
       rrts.insertAsNode(RandomSample.of(randomSampleInterface), 15);
-    System.out.println("rewireCount=" + rrts.rewireCount());
+    IO.println("rewireCount=" + rrts.rewireCount());
     RrtsNodes.costConsistency(root, transitionSpace, LengthCostFunction.INSTANCE);
     TimerFrame timerFrame = OwlGui.rrts(transitionSpace, root, transitionRegionQuery);
     timerFrame.setBounds(100, 100, 500, 500);

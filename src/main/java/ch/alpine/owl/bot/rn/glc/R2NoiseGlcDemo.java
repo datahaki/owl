@@ -67,7 +67,7 @@ enum R2NoiseGlcDemo {
     Timing timing = Timing.started();
     GlcExpand glcExpand = new GlcExpand(trajectoryPlanner);
     glcExpand.findAny(10_000);
-    System.out.println(glcExpand.getExpandCount() + " " + timing.seconds());
+    IO.println(glcExpand.getExpandCount() + " " + timing.seconds());
     Optional<GlcNode> optional = trajectoryPlanner.getBest();
     if (optional.isPresent()) {
       List<StateTime> trajectory = GlcNodes.getPathFromRootTo(optional.orElseThrow());

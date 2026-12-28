@@ -89,7 +89,7 @@ public class CarPolicyEntity extends PolicyEntity {
     prev_action = null;
     prev_reward = null;
     if (!episodeLog.isEmpty()) {
-      // System.out.println("learn " + episodeLog.size());
+      // IO.println("learn " + episodeLog.size());
       Sarsa sarsa = sarsaType.sarsa(carDiscreteModel, learningRate, qsa, sac, policy);
       int nstep = 50;
       Deque<StepRecord> deque = new LinkedList<>(episodeLog.subList(Math.max(1, episodeLog.size() - nstep), episodeLog.size()));
@@ -126,7 +126,7 @@ public class CarPolicyEntity extends PolicyEntity {
     Tensor actions = carDiscreteModel.actions(state);
     prev_action = policyWrap.next(state, actions);
     prev_action.set(pair.Get(1)::multiply, 1);
-    // System.out.println(prev_action);
+    // IO.println(prev_action);
     episodeIntegrator.move(prev_action, now);
     if (carDiscreteModel.isTerminal(prev_state)) {
       ++collisionCount;

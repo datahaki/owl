@@ -57,6 +57,6 @@ enum SatelliteDemo {
     timerFrame.geometricComponent().addRenderInterface(RegionRenderFactory.create(goalRegion));
     // ---
     timerFrame.setBounds(100, 100, 600, 600);
-    System.out.println("#expand = " + glcExpand.getExpandCount());
+    IO.println("#expand = " + glcExpand.getExpandCount());
   }
 }
