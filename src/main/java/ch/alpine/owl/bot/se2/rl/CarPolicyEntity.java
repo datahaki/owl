@@ -23,7 +23,6 @@ import ch.alpine.owlets.math.state.TrajectoryRegionQuery;
 import ch.alpine.subare.api.StepRecord;
 import ch.alpine.subare.pol.PolicyBase;
 import ch.alpine.subare.pol.PolicyType;
-import ch.alpine.subare.pol.PolicyWrap;
 import ch.alpine.subare.pol.StateActionCounter;
 import ch.alpine.subare.rate.DefaultLearningRate;
 import ch.alpine.subare.rate.LearningRate;
@@ -122,9 +121,7 @@ public class CarPolicyEntity extends PolicyEntity {
       episodeLog.add(new StepRecord(prev_state, prev_action, prev_reward, state, false));
     }
     prev_state = state;
-    PolicyWrap policyWrap = new PolicyWrap(policy);
-    Tensor actions = carDiscreteModel.actions(state);
-    prev_action = policyWrap.next(state, actions);
+    prev_action = policy.sample(state);
     prev_action.set(pair.Get(1)::multiply, 1);
     // IO.println(prev_action);
     episodeIntegrator.move(prev_action, now);
