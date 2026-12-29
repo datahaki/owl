@@ -23,6 +23,6 @@ enum ScanToState {
     Tensor revrse = Reverse.of(tensor);
     return VectorLexicographic.COMPARATOR.compare(tensor, revrse) <= 0 //
         ? Tensors.of(tensor, RealScalar.ONE)
-        : Tensors.of(revrse, RealScalar.ONE.negate());
+        : Tensors.of(revrse, RealScalar.MINUS_ONE);
   }
 }

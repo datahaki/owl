@@ -9,6 +9,6 @@ class Rice2StateSpaceModelTest {
   @Test
   void testFails() {
     Rice2StateSpaceModel.of(RealScalar.ZERO);
-    Rice2StateSpaceModel.of(RealScalar.of(-1));
+    Rice2StateSpaceModel.of(RealScalar.MINUS_ONE);
   }
 }

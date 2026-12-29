@@ -49,7 +49,7 @@ class BalloonStateSpaceModel implements StateSpaceModel, Serializable {
     Scalar theta = x.Get(3);
     // ---
     /** unknown perturbation due to vertical velocity of wind */
-    Scalar w = RealScalar.ONE.negate();// of( //
+    Scalar w = RealScalar.MINUS_ONE;// of( //
     // 2 * SimplexContinuousNoise.at(x1.number().doubleValue(), y.number().doubleValue(), vel.number().doubleValue(), theta.number().doubleValue()));
     /* unknown horizontal movement due to horizontal winds */
     Scalar x_dot = horizontalWinds(y);

@@ -139,7 +139,7 @@ public class CarPolicyEntity extends PolicyEntity {
 
   public Scalar _reward(Tensor state, Tensor action, Tensor next) {
     return !CarDiscreteModel.isTerminal(state) && CarDiscreteModel.isTerminal(next) //
-        ? RealScalar.of(-1)
+        ? RealScalar.MINUS_ONE
         : RealScalar.ZERO;
   }
 

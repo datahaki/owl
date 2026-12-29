@@ -27,7 +27,7 @@ class ClothoidPursuitTest {
   void testPointRadius1Neg() {
     PursuitInterface pursuitInterface = ClothoidPursuit.of(Tensors.vector(1, -1, -Math.PI / 2));
     Optional<Scalar> optional = pursuitInterface.firstRatio();
-    Chop._03.requireClose(optional.get(), RealScalar.ONE.negate());
+    Chop._03.requireClose(optional.get(), RealScalar.MINUS_ONE);
   }
 
   @Test

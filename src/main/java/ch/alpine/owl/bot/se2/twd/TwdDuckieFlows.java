@@ -42,8 +42,8 @@ public class TwdDuckieFlows extends TwdFlows {
       Scalar omega = (Scalar) _omega;
       list.add(singleton(RealScalar.ONE, omega));
       list.add(singleton(omega.negate(), RealScalar.ONE));
-      list.add(singleton(RealScalar.ONE.negate(), omega.negate()));
-      list.add(singleton(omega, RealScalar.ONE.negate()));
+      list.add(singleton(RealScalar.MINUS_ONE, omega.negate()));
+      list.add(singleton(omega, RealScalar.MINUS_ONE));
     }
     return list;
   }
