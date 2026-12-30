@@ -14,7 +14,6 @@ import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Scalars;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.Tensors;
-import ch.alpine.tensor.alg.Array;
 import ch.alpine.tensor.alg.Range;
 import ch.alpine.tensor.api.ScalarUnaryOperator;
 import ch.alpine.tensor.lie.Permutations;
@@ -59,7 +58,7 @@ class CarDiscreteModel implements DiscreteModel {
   @Override // from DiscreteModel
   public Tensor actions(Tensor state) {
     return isTerminal(state) //
-        ? Array.zeros(1, 3)
+        ? Tensors.unmodifiableEmpty()
         : actions;
   }
 

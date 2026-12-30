@@ -89,7 +89,7 @@ public class CarPolicyEntity extends PolicyEntity {
     prev_reward = null;
     if (!episodeLog.isEmpty()) {
       // IO.println("learn " + episodeLog.size());
-      Sarsa sarsa = sarsaType.sarsa(carDiscreteModel, learningRate, qsa, sac, policy);
+      Sarsa sarsa = sarsaType.sarsa(learningRate, qsa, sac, policy);
       int nstep = 50;
       Deque<StepRecord> deque = new LinkedList<>(episodeLog.subList(Math.max(1, episodeLog.size() - nstep), episodeLog.size()));
       while (!deque.isEmpty()) {
