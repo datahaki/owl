@@ -41,7 +41,7 @@ class WaypointDistanceImage {
         width.multiply(model2pixel).number().floatValue(), //
         BasicStroke.CAP_ROUND, BasicStroke.JOIN_ROUND);
     graphics.setStroke(basicStroke);
-    Path2D path = new GeometricLayer(Tensors.matrix(new Scalar[][] { //
+    Path2D path = GeometricLayer.of(Tensors.matrix(new Scalar[][] { //
         { model2pixel, RealScalar.ZERO, RealScalar.ZERO }, //
         { RealScalar.ZERO, model2pixel.negate(), RealScalar.of(dimension.height - 1) }, //
         { RealScalar.ZERO, RealScalar.ZERO, RealScalar.ONE } })).toPath2D(waypoints);

@@ -10,7 +10,6 @@ import ch.alpine.bridge.gfx.GeometricLayer;
 import ch.alpine.tensor.Tensors;
 import ch.alpine.tensor.alg.Array;
 import ch.alpine.tensor.io.ImageFormat;
-import ch.alpine.tensor.mat.IdentityMatrix;
 
 class EtaRenderTest {
   @Test
@@ -18,7 +17,7 @@ class EtaRenderTest {
     EtaRender etaRender = new EtaRender(Tensors.vector(1, 2));
     BufferedImage bi = ImageFormat.of(Array.zeros(100, 100, 4));
     Graphics2D graphics = bi.createGraphics();
-    etaRender.render(new GeometricLayer(IdentityMatrix.of(3)), graphics);
+    etaRender.render(GeometricLayer.identity(), graphics);
     graphics.dispose();
   }
 
@@ -27,7 +26,7 @@ class EtaRenderTest {
     EtaRender etaRender = new EtaRender(Tensors.vector(1));
     BufferedImage bi = ImageFormat.of(Array.zeros(100, 100, 4));
     Graphics2D graphics = bi.createGraphics();
-    etaRender.render(new GeometricLayer(IdentityMatrix.of(3)), graphics);
+    etaRender.render(GeometricLayer.identity(), graphics);
     graphics.dispose();
   }
 }

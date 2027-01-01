@@ -67,7 +67,7 @@ public class ShadowMapArea implements RenderInterface {
 
   public void updateMap(Area area, StateTime stateTime, float timeDelta) {
     Se2Bijection se2Bijection = new Se2Bijection(stateTime.state());
-    GeometricLayer geom = new GeometricLayer(se2Bijection.forward_se2());
+    GeometricLayer geom = GeometricLayer.of(se2Bijection.forward_se2());
     Path2D lidarPath2D = geom.toPath2D(lidar.getPolygon(stateTime));
     Area lidarArea = new Area(lidarPath2D);
     dilate(lidarArea, rMin);

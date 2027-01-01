@@ -59,7 +59,7 @@ public class OwlAnimationFrame {
           public void run() {
             BufferedImage offscreen = OffscreenRender.of(timerFrame.geometricComponent());
             StateTime stateTime = abstractEntity.getStateTimeNow();
-            GeometricLayer geometricLayer = new GeometricLayer(timerFrame.geometricComponent().getModel2Pixel());
+            GeometricLayer geometricLayer = GeometricLayer.of(timerFrame.geometricComponent().getModel2Pixel());
             Point2D now = geometricLayer.toPoint2D(stateTime.state());
             // Point now = geometricComponent.toPixel();
             if (Objects.isNull(point) || MARGIN < inftyNorm(point, now))

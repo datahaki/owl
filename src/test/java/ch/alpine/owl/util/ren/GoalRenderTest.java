@@ -12,7 +12,6 @@ import ch.alpine.owlets.math.state.StateTime;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.alg.Array;
 import ch.alpine.tensor.io.ImageFormat;
-import ch.alpine.tensor.mat.IdentityMatrix;
 
 class GoalRenderTest {
   @Test
@@ -20,7 +19,7 @@ class GoalRenderTest {
     BufferedImage bi = ImageFormat.of(Array.zeros(100, 100, 4));
     GoalRender goalRender = new GoalRender(Arrays.asList(new StateTime(Array.zeros(2), RealScalar.ONE)));
     Graphics2D graphics = bi.createGraphics();
-    goalRender.render(new GeometricLayer(IdentityMatrix.of(3)), graphics);
+    goalRender.render(GeometricLayer.identity(), graphics);
     graphics.dispose();
   }
 
@@ -29,7 +28,7 @@ class GoalRenderTest {
     BufferedImage bi = ImageFormat.of(Array.zeros(100, 100, 4));
     GoalRender goalRender = new GoalRender(null);
     Graphics2D graphics = bi.createGraphics();
-    goalRender.render(new GeometricLayer(IdentityMatrix.of(3)), graphics);
+    goalRender.render(GeometricLayer.identity(), graphics);
     graphics.dispose();
   }
 }
